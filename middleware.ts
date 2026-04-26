@@ -1,0 +1,30 @@
+export { default } from "next-auth/middleware";
+
+export const config = {
+  matcher: [
+    "/",
+    "/knowledge-graph/:path*",
+    "/api/tasks/:path*",
+    "/api/skills/:path*",
+    "/api/roles/:path*",
+    "/api/learning-path/:path*",
+    "/api/recommendations/:path*",
+    "/api/analytics/:path*",
+    "/api/career-path/:path*",
+    "/api/mentor/:path*",
+    "/api/resume/:path*",
+    "/api/user/:path*",
+    "/api/exploration/:path*",
+    "/api/streak/:path*",
+    "/api/personalization/:path*",
+    "/api/dashboard/:path*",
+    "/settings/:path*",
+    "/ai-mentor/:path*",
+    "/career-path/:path*",
+    "/skill-gap/:path*",
+    "/analytics/:path*",
+    "/resume-parse/:path*",
+    "/skills/:path*",
+    "/support/:path*",
+  ],
+};

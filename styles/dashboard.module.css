@@ -1,0 +1,270 @@
+.page {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hero h1 {
+  margin: 0.5rem 0 0.9rem;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+  line-height: 0.95;
+}
+
+.hero h1 span {
+  color: var(--blue-soft);
+}
+
+.hero p {
+  max-width: 860px;
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.heroMeta span {
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-soft);
+  font-size: 0.88rem;
+}
+
+.kicker {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.84rem;
+}
+
+.status {
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  color: var(--green);
+  background: rgba(49, 227, 104, 0.08);
+  border: 1px solid rgba(49, 227, 104, 0.16);
+  white-space: nowrap;
+  box-shadow: 0 0 24px rgba(49, 227, 104, 0.1);
+}
+
+.statusOffline {
+  color: #ffb5b5;
+  background: rgba(255, 101, 101, 0.1);
+  border-color: rgba(255, 101, 101, 0.18);
+  box-shadow: 0 0 24px rgba(255, 101, 101, 0.1);
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.metricCard {
+  min-height: 168px;
+  display: grid;
+  align-content: end;
+  gap: 0.4rem;
+}
+
+.metricLabel {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.82rem;
+}
+
+.metricValue {
+  font-size: 2.8rem;
+}
+
+.metricTrend {
+  color: var(--text-soft);
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(340px, 0.95fr);
+  gap: 1rem;
+}
+
+.primaryColumn {
+  display: grid;
+  gap: 1rem;
+}
+
+.actionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.actionTile {
+  display: grid;
+  place-items: center;
+  gap: 0.85rem;
+  min-height: 148px;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+.recommendationList {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.recommendationCard {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.recommendationHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.recommendationCard p {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+
+.recommendationBar {
+  height: 0.34rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.recommendationBar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--green), #9cffbd);
+}
+
+.chartCard {
+  display: grid;
+  gap: 1rem;
+}
+
+.chartWrap {
+  position: relative;
+  z-index: 1;
+}
+
+.activityFeed {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.activityFeed div {
+  display: grid;
+  gap: 0.25rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.activityFeed span {
+  color: var(--text-soft);
+}
+
+.supportingCopy {
+  margin: 0 0 1rem;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.extractionSummary {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.extractionSummary p {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.extractionMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.extractionMeta span {
+  padding: 0.5rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-soft);
+  font-size: 0.86rem;
+}
+
+.banner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 2rem;
+}
+
+.bannerCopy {
+  max-width: 720px;
+}
+
+.bannerCopy h2 {
+  margin: 0.45rem 0 0.75rem;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.bannerCopy p {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.bannerButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 1.2rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+@media (max-width: 1180px) {
+  .metricGrid,
+  .actionGrid,
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .banner {
+    flex-direction: column;
+  }
+}

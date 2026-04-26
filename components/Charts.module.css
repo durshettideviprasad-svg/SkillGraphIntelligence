@@ -1,0 +1,318 @@
+.chartWrap {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.lineChart {
+  width: 100%;
+  min-height: 260px;
+  overflow: visible;
+}
+
+.gridLine,
+.radarRing,
+.radarAxis {
+  stroke: rgba(255, 255, 255, 0.08);
+  stroke-width: 1;
+}
+
+.personalLine,
+.marketLine {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.personalLine {
+  stroke: #b7c9ff;
+}
+
+.marketLine {
+  stroke: #d7b5ff;
+  stroke-dasharray: 9 10;
+  stroke-width: 3;
+}
+
+.lineLabels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-dim);
+  font-size: 0.86rem;
+}
+
+.radarChart {
+  width: 100%;
+  max-width: 430px;
+  justify-self: center;
+}
+
+.targetPolygon {
+  fill: rgba(212, 177, 255, 0.16);
+  stroke: rgba(212, 177, 255, 0.88);
+  stroke-width: 2.5;
+}
+
+.currentPolygon {
+  fill: rgba(155, 182, 255, 0.22);
+  stroke: rgba(155, 182, 255, 0.92);
+  stroke-width: 2.5;
+}
+
+.radarLabel {
+  fill: var(--text-soft);
+  font-size: 12px;
+  text-anchor: middle;
+}
+
+.targetDot {
+  fill: rgba(212, 177, 255, 0.95);
+  stroke: rgba(24, 18, 34, 0.9);
+  stroke-width: 1;
+}
+
+.currentDot {
+  fill: rgba(155, 182, 255, 0.98);
+  stroke: rgba(16, 20, 28, 0.92);
+  stroke-width: 1;
+}
+
+.radarCore {
+  fill: rgba(7, 12, 20, 0.88);
+  stroke: rgba(255, 255, 255, 0.08);
+  stroke-width: 1;
+}
+
+.radarCenterLabel {
+  fill: var(--text-dim);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-anchor: middle;
+}
+
+.radarCenterValue {
+  fill: var(--text);
+  font-size: 16px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.branchMap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  min-height: 440px;
+  position: relative;
+  margin: 3rem 0;
+}
+
+.branchSvg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.branchSvg path {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.15);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.branchLeft {
+  display: flex;
+  align-items: center;
+  z-index: 1;
+}
+
+.currentNode {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(155, 182, 255, 0.08), rgba(0, 0, 0, 0));
+  border: 1px solid rgba(155, 182, 255, 0.25);
+  box-shadow: 0 0 30px rgba(155, 182, 255, 0.05);
+}
+
+.currentNode span {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+}
+
+.currentNode strong {
+  font-size: 0.95rem;
+}
+
+.nodeIcon {
+  font-size: 1.4rem;
+  color: var(--blue-soft);
+  margin-bottom: 0.2rem;
+}
+
+.branchRight {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  z-index: 1;
+}
+
+.targetStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  backdrop-filter: blur(12px);
+  min-width: 340px;
+}
+
+.targetRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.targetRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.targetRow:hover {
+  opacity: 0.8;
+}
+
+.targetRowActive {
+  position: relative;
+}
+
+.targetRowActive::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  top: 0;
+  height: 100%;
+  width: 3px;
+  background: var(--green);
+  border-radius: 2px;
+}
+
+.trInfo {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.trHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.trHeader strong {
+  font-size: 1.15rem;
+}
+
+.trHeader span {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-dim);
+}
+
+.trMetrics {
+  display: flex;
+  gap: 2rem;
+}
+
+.trMetrics div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.trMetrics span {
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.trMetrics strong {
+  font-size: 1.1rem;
+}
+
+.targetRowActive .trMetrics strong:last-child {
+  color: var(--green);
+}
+
+.iconStack {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  gap: 1.25rem;
+  padding: 1rem 0;
+}
+
+.tnBubble {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.tnBubbleInner {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.tnBubble_0 .tnBubbleInner {
+  background: rgba(155, 182, 255, 0.08);
+  color: var(--blue-soft);
+  border: 1px solid rgba(155, 182, 255, 0.4);
+  box-shadow: 0 0 20px rgba(155, 182, 255, 0.15);
+}
+
+.tnBubble_1 .tnBubbleInner {
+  background: rgba(214, 183, 255, 0.08);
+  color: var(--purple);
+  border: 1px solid rgba(214, 183, 255, 0.4);
+  box-shadow: 0 0 20px rgba(214, 183, 255, 0.15);
+}
+
+.tnBubble_2 .tnBubbleInner {
+  background: rgba(49, 227, 104, 0.08);
+  color: var(--green);
+  border: 1px solid rgba(49, 227, 104, 0.4);
+  box-shadow: 0 0 20px rgba(49, 227, 104, 0.15);
+}
+
+@media (max-width: 900px) {
+  .branchMap {
+    flex-direction: column;
+  }
+
+  .branchSvg {
+    display: none;
+  }
+}

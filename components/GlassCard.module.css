@@ -1,0 +1,74 @@
+.card {
+  position: relative;
+  padding: 1.4rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(28, 29, 36, 0.9), rgba(18, 19, 23, 0.88));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(26px);
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.08), transparent 28%);
+  opacity: 0.7;
+}
+
+.blue::after,
+.green::after,
+.purple::after,
+.red::after,
+.yellow::after {
+  content: "";
+  position: absolute;
+  inset: auto 14% -38% 14%;
+  height: 120px;
+  filter: blur(42px);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.blue::after {
+  background: rgba(0, 112, 243, 0.8);
+}
+
+.green::after {
+  background: rgba(49, 227, 104, 0.72);
+}
+
+.purple::after {
+  background: rgba(202, 161, 255, 0.78);
+}
+
+.red::after {
+  background: rgba(255, 109, 125, 0.72);
+}
+
+.yellow::after {
+  background: rgba(245, 174, 68, 0.76);
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.eyebrow {
+  color: var(--text-dim);
+  font-size: 0.76rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.52rem;
+  font-weight: 600;
+}

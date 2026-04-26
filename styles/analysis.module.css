@@ -1,0 +1,590 @@
+.page {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.kicker {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.82rem;
+}
+
+.hero h1 {
+  margin: 0.45rem 0 0.8rem;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  line-height: 0.96;
+}
+
+.hero h1 span {
+  color: var(--blue-soft);
+}
+
+.hero p {
+  margin: 0;
+  max-width: 820px;
+  color: var(--text-soft);
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.delta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1.25rem;
+  background: rgba(49, 227, 104, 0.05);
+  border: 1px solid rgba(49, 227, 104, 0.15);
+  min-width: 140px;
+}
+
+.deltaValue {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--green);
+  line-height: 1;
+}
+
+.deltaLabel {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.4rem;
+}
+
+.readinessBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1.25rem;
+  background: rgba(142, 176, 255, 0.05);
+  border: 1px solid rgba(142, 176, 255, 0.15);
+  min-width: 140px;
+}
+
+.readinessBadge strong {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--blue-soft);
+  line-height: 1;
+}
+
+.readinessBadge span {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(320px, 0.85fr);
+  gap: 1rem;
+}
+
+.chartCard {
+  display: grid;
+  gap: 1rem;
+  min-height: 560px;
+}
+
+.metricFooter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.metricFooter div {
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.04);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.metricFooter span {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+}
+
+.metricFooter strong {
+  font-size: 1.8rem;
+}
+
+.sideColumn {
+  display: grid;
+  gap: 1rem;
+}
+
+.peakList {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.peakRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 1rem;
+}
+
+.peakDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.peakInfo {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.peakInfo span {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.gapList {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.gapRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.gapRow:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(142, 176, 255, 0.18);
+}
+
+.gapInfo {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.gapTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.gapRationale {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  line-height: 1.4;
+}
+
+.gapDelta {
+  color: var(--red);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.urgencyBadge {
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-dim);
+}
+
+.urgencyBadge[data-urgency="critical"] {
+  background: rgba(255, 92, 92, 0.12);
+  color: #ffb5b5;
+}
+
+.urgencyBadge[data-urgency="high"] {
+  background: rgba(255, 184, 77, 0.12);
+  color: #ffcd85;
+}
+
+.urgencyBadge[data-urgency="medium"] {
+  background: rgba(142, 176, 255, 0.12);
+  color: var(--blue-soft);
+}
+
+.salaryValue {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem 1.2rem;
+  border-radius: 1.15rem;
+  color: white;
+  background: linear-gradient(90deg, #8eb0ff, #1f7cff);
+}
+
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr 0.8fr;
+  gap: 1rem;
+}
+
+.bottomGridFull {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.metricCard {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.75rem !important;
+  gap: 0.75rem;
+}
+
+.metricTitle {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.metricProgressBar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.metricProgressFill {
+  height: 100%;
+  background: var(--blue-soft);
+  border-radius: 3px;
+}
+
+.insightAction {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--purple);
+  font-size: 0.9rem;
+}
+
+.rankingCard {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.75rem !important;
+  gap: 0.5rem;
+}
+
+.rankingTitle {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.rankingMain {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rankingMain strong {
+  font-size: 2.2rem;
+}
+
+.rankBadge {
+  padding: 0.3rem 0.6rem;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.rankMeta {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.tagList span {
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-soft);
+}
+
+.strengthTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--green);
+}
+
+.copy {
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.bridgeMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.bridgeMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.statStack {
+  display: grid;
+  gap: 1rem;
+}
+
+.statRow {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.statLabel {
+  color: var(--text-dim);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.statValue {
+  margin-top: 0.15rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.statValueCompact {
+  margin-top: 0.15rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.statIconPurple {
+  color: #d6b7ff;
+}
+
+.statIconGreen {
+  color: var(--green);
+}
+
+.statIconAmber {
+  color: #ffb84d;
+}
+
+.statIconBlue {
+  color: var(--blue-soft);
+}
+
+.recommendationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.recommendationCard {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(104, 146, 255, 0.18);
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.recommendationCard:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(142, 176, 255, 0.28);
+}
+
+.recommendationHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.recommendationHeader h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.demandBadge {
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-dim);
+}
+
+.demandBadge[data-hot="true"] {
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--green);
+}
+
+.recommendationCopy {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.recommendationFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.recommendationMeta {
+  display: flex;
+  gap: 0.8rem;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+}
+
+.recommendationLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--blue-soft);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.sectionHeader {
+  margin: 1.5rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sectionHeader span {
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.competencyGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.compCard {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem 1rem !important;
+  gap: 0.5rem;
+}
+
+.compIcon {
+  color: var(--text-soft);
+  margin-bottom: 0.5rem;
+}
+
+.compCard strong {
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.status_green {
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.status_red {
+  color: var(--red);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.status_blue {
+  color: var(--blue-soft);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+@media (max-width: 1180px) {
+
+  .grid,
+  .bottomGrid,
+  .bottomGridFull,
+  .metricFooter,
+  .competencyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 1400px) {
+  .competencyGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,669 @@
+.page {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.hero h1 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+}
+
+.kicker {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.82rem;
+}
+
+/* ────────────────────────────────────
+   MAIN LAYOUT GRID
+──────────────────────────────────────*/
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.profileSidebar {
+  width: 340px;
+  flex-shrink: 0;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ────────────────────────────────────
+   PROFILE SIDEBAR
+──────────────────────────────────────*/
+.profileCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.avatarWrapper {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.avatarMock {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+}
+
+.avatarMock img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editAvatar {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: var(--blue-soft);
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid #1c1c1c;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.editAvatar:hover {
+  transform: scale(1.1);
+}
+
+.profileTitle {
+  margin-bottom: 2.5rem;
+}
+
+.profileTitle h3 {
+  font-size: 1.7rem;
+  margin: 0 0 0.3rem 0;
+}
+
+.profileTitle span {
+  color: var(--blue-soft);
+  font-size: 0.95rem;
+}
+
+.profileSection {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 1.25rem;
+}
+
+.profileSection>span {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.infoBox {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ────────────────────────────────────
+   GRAPH CUSTOMIZATION
+──────────────────────────────────────*/
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.cardHeader h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.5rem;
+}
+
+.cardHeader p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+.sparkleIcon {
+  color: var(--purple);
+}
+
+.graphCustomGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.leftToggles {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.controlRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controlLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.controlLabel strong {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.controlLabel span {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+/* Custom Checkbox as Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 28px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.sliderRound {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.sliderRound:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: var(--text-soft);
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked+.sliderRound {
+  background-color: var(--blue-soft);
+}
+
+input:checked+.sliderRound:before {
+  transform: translateX(22px);
+  background-color: white;
+}
+
+/* Custom Range */
+.rangeControl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.rangeHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.rangeHeader span {
+  color: var(--text-dim);
+}
+
+.rangeHeader strong {
+  color: var(--blue-soft);
+}
+
+.styledRange {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  outline: none;
+}
+
+.styledRange::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: var(--blue-soft);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(157, 182, 255, 0.5);
+}
+
+/* Right Toggles area */
+.rightToggles {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.zoomSection>span {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.zoomChips {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.zoomChip {
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-soft);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.zoomChip:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.activeZoom {
+  border-color: var(--text);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.shaderCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.shaderIcon {
+  background: rgba(214, 183, 255, 0.1);
+  color: var(--purple);
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+
+.shaderCard strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.shaderCard p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
+/* ────────────────────────────────────
+   BOTTOM ROW (AI Prefs + Privacy)
+──────────────────────────────────────*/
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.iconGreen {
+  color: var(--green);
+}
+
+.prefsGrid {
+  display: display;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.prefCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prefCol span {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+}
+
+.styledSelect {
+  width: 100%;
+  padding: 0.85rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.styledSelect:focus {
+  outline: none;
+  border-color: var(--text-soft);
+}
+
+.styledRangeGreen {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.1) 50%, rgba(255, 255, 255, 0.05) 100%);
+  border-radius: 4px;
+  outline: none;
+}
+
+.styledRangeGreen::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: var(--green);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(49, 227, 104, 0.6);
+}
+
+.spectrumLabels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.spectrumLabels span {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+}
+
+.adaptiveNotice {
+  margin-top: 2rem;
+  background: rgba(49, 227, 104, 0.05);
+  border: 1px solid rgba(49, 227, 104, 0.15);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--green);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Data & Privacy */
+
+.iconGhost {
+  color: var(--text-soft);
+}
+
+.privacyStatusRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.privacyStatusRow>div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px rgba(49, 227, 104, 0.6);
+}
+
+.statusInfo strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+}
+
+.statusInfo span {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.ghostBtn {
+  background: transparent;
+  color: var(--text-soft);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ghostBtn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.privacyActionList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.actionRowBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.15rem;
+  border-radius: 1rem;
+  color: var(--text);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.actionRowBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.actionArrow {
+  margin-left: auto;
+  color: var(--text-soft);
+}
+
+.dangerZone {
+  border: 1px solid rgba(255, 100, 100, 0.15);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: rgba(255, 100, 100, 0.02);
+}
+
+.dangerLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--red);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.dangerBtn {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.dangerBtn:hover {
+  color: var(--red);
+}
+
+/* ────────────────────────────────────
+   ADMIN BAR BOTTOM
+──────────────────────────────────────*/
+
+.adminBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.systemStatus {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+}
+
+.systemStatus strong.nominal {
+  color: var(--green);
+}
+
+.systemStatus strong {
+  color: var(--text);
+}
+
+.divider {
+  color: rgba(255, 255, 255, 0.1);
+}
+
+.adminActions {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.discardBtn {
+  background: transparent;
+  border: 0;
+  color: var(--text-soft);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.commitBtn {
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8cb0ff, #1f7cff);
+  color: white;
+  border: none;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.commitBtn:hover {
+  opacity: 0.9;
+}
+
+.commitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1300px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .profileSidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .graphCustomGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomRow {
+    grid-template-columns: 1fr;
+  }
+
+  .adminBar {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,110 @@
+.page {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.hero h1 {
+  margin: 0.45rem 0 0.8rem;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  line-height: 0.96;
+}
+
+.hero p {
+  margin: 0;
+  max-width: 840px;
+  color: var(--text-soft);
+  line-height: 1.65;
+  font-size: 1.08rem;
+}
+
+.kicker {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.82rem;
+}
+
+.badge {
+  padding: 0.9rem 1rem;
+  border-radius: 999px;
+  color: var(--green);
+  background: rgba(49, 227, 104, 0.08);
+  border: 1px solid rgba(49, 227, 104, 0.16);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.75fr);
+  gap: 1rem;
+}
+
+.docsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.9rem;
+}
+
+.docsGrid article {
+  padding: 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.docsGrid p,
+.copy {
+  color: var(--text-soft);
+  line-height: 1.65;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.15rem;
+  border-radius: 1rem;
+  color: white;
+  background: linear-gradient(90deg, #6b14ff, #b37bff);
+}
+
+.healthGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+.healthGrid div {
+  padding: 1rem;
+  border-radius: 1.15rem;
+  background: rgba(255, 255, 255, 0.04);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.healthGrid span {
+  color: var(--text-dim);
+}
+
+.healthGrid strong {
+  font-size: 1.45rem;
+}
+
+@media (max-width: 1180px) {
+
+  .grid,
+  .docsGrid,
+  .healthGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

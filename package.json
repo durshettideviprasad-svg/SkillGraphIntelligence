@@ -1,0 +1,43 @@
+{
+  "name": "skillgraph-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "tsx scripts/seed.ts",
+    "import:skills": "tsx scripts/import-skills.ts",
+    "import:jobs": "tsx scripts/import-jobs.ts",
+    "audit:graph": "tsx scripts/audit-graph.ts",
+    "fetch:data": "powershell -ExecutionPolicy Bypass -File scripts/fetch-official-data.ps1",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "clsx": "^2.1.1",
+    "csv-parse": "^5.5.6",
+    "d3": "^7.9.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "mammoth": "^1.8.0",
+    "neo4j-driver": "^5.27.0",
+    "next": "^15.1.4",
+    "next-auth": "^4.24.14",
+    "openai": "^4.77.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.5.0",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^22.10.2",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

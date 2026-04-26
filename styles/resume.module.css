@@ -1,0 +1,144 @@
+.page {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.hero h1 {
+  margin: 0.45rem 0 0.8rem;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  line-height: 0.98;
+}
+
+.hero h1 span {
+  color: var(--blue-soft);
+}
+
+.hero p {
+  margin: 0;
+  max-width: 860px;
+  color: var(--text-soft);
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.kicker {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.82rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.92fr);
+  gap: 1rem;
+}
+
+.leftColumn {
+  display: grid;
+  gap: 1rem;
+}
+
+.uploadCard {
+  min-height: 460px;
+}
+
+.uploadDropzone {
+  width: 100%;
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  gap: 0.85rem;
+  border: 1px dashed rgba(174, 194, 255, 0.16);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top center, rgba(93, 126, 229, 0.14), transparent 32%),
+    rgba(10, 11, 15, 0.92);
+  color: var(--text);
+}
+
+.uploadDropzone span {
+  max-width: 400px;
+  text-align: center;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.uploadDropzone b {
+  margin-top: 0.5rem;
+  padding: 0.9rem 1.35rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8cb0ff, #c2d0ff);
+  color: #08111e;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.scanRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--text-soft);
+}
+
+.scanRow strong {
+  color: var(--blue-soft);
+  font-size: 1.6rem;
+}
+
+.progressTrack {
+  height: 0.4rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.progressFill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #8cb0ff, #c2d0ff);
+}
+
+.scanStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.scanStats div {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.95rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.scanStats span {
+  color: var(--text-dim);
+}
+
+.recommendationCopy {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.65;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1180px) {
+  .grid,
+  .scanStats {
+    grid-template-columns: 1fr;
+  }
+}
